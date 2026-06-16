@@ -1,0 +1,25 @@
+.root {
+    -fx-font-family: "Times New Roman";
+    -fx-background-color: white;
+    -fx-font-size: 15px;
+}
+
+.top {
+    -fx-background-color: #7FFF00;
+    -fx-padding: 10;
+}
+
+.accent-button {
+    -fx-background-color: #00FA9A;
+}
+
+.card {
+    -fx-border-color: black;
+    -fx-border-width: 2;
+    -fx-padding: 10;
+}
+
+.photo-box {
+    -fx-border-color: black;
+    -fx-border-width: 2;
+}
